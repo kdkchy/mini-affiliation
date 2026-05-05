@@ -1,0 +1,20 @@
+[
+    {
+      "id": "aff_1",
+      "user_id": "user_aff_1",
+      "product_id": "product_1",
+      "status": "active"
+    },
+    {
+      "id": "aff_2",
+      "user_id": "user_aff_1",
+      "product_id": "product_2",
+      "status": "active"
+    },
+    {
+      "id": "aff_3",
+      "user_id": "user_aff_2",
+      "product_id": "product_3",
+      "status": "active"
+    }
+  ]

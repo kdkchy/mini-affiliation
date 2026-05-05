@@ -1,0 +1,34 @@
+[
+    {
+      "id": "product_1",
+      "tenant_id": "tenant_1",
+      "name": "Nike Air Zoom Pegasus 40",
+      "category": "running shoes",
+      "description": "Lightweight daily running shoes for road running, jogging, and marathon training.",
+      "price": 129
+    },
+    {
+      "id": "product_2",
+      "tenant_id": "tenant_2",
+      "name": "Adidas Ultraboost Light",
+      "category": "running shoes",
+      "description": "Comfortable running shoes with responsive cushioning for long distance runs.",
+      "price": 149
+    },
+    {
+      "id": "product_3",
+      "tenant_id": "tenant_1",
+      "name": "Asics Gel Nimbus 26",
+      "category": "running shoes",
+      "description": "Premium cushioned shoes for neutral runners and daily training.",
+      "price": 160
+    },
+    {
+      "id": "product_4",
+      "tenant_id": "tenant_2",
+      "name": "Under Armour Training Shirt",
+      "category": "sports apparel",
+      "description": "Breathable workout shirt for gym, running, and fitness training.",
+      "price": 35
+    }
+  ]

@@ -1,0 +1,17 @@
+[
+    {
+      "id": "user_aff_1",
+      "name": "Alex Runner",
+      "type": "affiliate_user"
+    },
+    {
+      "id": "user_aff_2",
+      "name": "Maya Fit",
+      "type": "affiliate_user"
+    },
+    {
+      "id": "buyer_1",
+      "name": "John Buyer",
+      "type": "buyer"
+    }
+]
