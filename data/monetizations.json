@@ -117,5 +117,70 @@
     "currency": "USD",
     "status": "pending",
     "created_at": "2026-05-05T09:48:33.463Z"
+  },
+  {
+    "id": "mon_23b0c513",
+    "type": "search_commission",
+    "affiliate_user_id": "user_aff_1",
+    "product_id": "product_1",
+    "tenant_id": "tenant_1",
+    "recommendation_id": "rec_1",
+    "search_query": "best running shoes",
+    "amount": 0.15,
+    "currency": "USD",
+    "status": "pending",
+    "created_at": "2026-05-05T09:58:10.868Z"
+  },
+  {
+    "id": "mon_aa7d6a34",
+    "type": "search_commission",
+    "affiliate_user_id": "user_aff_1",
+    "product_id": "product_1",
+    "tenant_id": "tenant_1",
+    "recommendation_id": "rec_60262dc9",
+    "search_query": "best running shoes",
+    "amount": 0.15,
+    "currency": "USD",
+    "status": "pending",
+    "created_at": "2026-05-05T09:58:10.869Z"
+  },
+  {
+    "id": "mon_d1c0c152",
+    "type": "search_commission",
+    "affiliate_user_id": "user_aff_1",
+    "product_id": "product_2",
+    "tenant_id": "tenant_2",
+    "recommendation_id": "rec_2",
+    "search_query": "best running shoes",
+    "amount": 0.2,
+    "currency": "USD",
+    "status": "pending",
+    "created_at": "2026-05-05T09:58:10.869Z"
+  },
+  {
+    "id": "mon_11cd3f74",
+    "type": "search_commission",
+    "affiliate_user_id": "user_aff_1",
+    "product_id": "product_2",
+    "tenant_id": "tenant_2",
+    "recommendation_id": "rec_05193367",
+    "search_query": "best running shoes",
+    "amount": 0.15,
+    "currency": "USD",
+    "status": "pending",
+    "created_at": "2026-05-05T09:58:10.869Z"
+  },
+  {
+    "id": "mon_ada3694a",
+    "type": "search_commission",
+    "affiliate_user_id": "user_aff_2",
+    "product_id": "product_3",
+    "tenant_id": "tenant_1",
+    "recommendation_id": "rec_3",
+    "search_query": "best running shoes",
+    "amount": 0.25,
+    "currency": "USD",
+    "status": "pending",
+    "created_at": "2026-05-05T09:58:10.869Z"
   }
 ]
