@@ -1,0 +1,38 @@
+[
+  {
+    "id": "order_cff6a3b5",
+    "type": "normal_purchase",
+    "buyer_id": "buyer_1",
+    "product_id": "product_2",
+    "tenant_id": "tenant_2",
+    "recommendation_id": null,
+    "affiliate_user_id": null,
+    "price": 149,
+    "currency": "USD",
+    "created_at": "2026-05-05T09:28:52.660Z"
+  },
+  {
+    "id": "order_a2a44aa7",
+    "type": "affiliate_purchase",
+    "buyer_id": "buyer_1",
+    "product_id": "product_1",
+    "tenant_id": "tenant_1",
+    "recommendation_id": "rec_60262dc9",
+    "affiliate_user_id": "user_aff_1",
+    "price": 129,
+    "currency": "USD",
+    "created_at": "2026-05-05T09:36:12.275Z"
+  },
+  {
+    "id": "order_90fb8189",
+    "type": "affiliate_purchase",
+    "buyer_id": "buyer_1",
+    "product_id": "product_3",
+    "tenant_id": "tenant_1",
+    "recommendation_id": "rec_3",
+    "affiliate_user_id": "user_aff_2",
+    "price": 160,
+    "currency": "USD",
+    "created_at": "2026-05-05T09:43:28.589Z"
+  }
+]

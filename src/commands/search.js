@@ -1,4 +1,6 @@
+const { FILES, getData, writeJson } = require("../dataStore");
 const { getDisplayName } = require("../domain");
+const { createId } = require("../id");
 const { searchProducts } = require("../searchEngine");
 
 function printSearchRecommendation(rec) {
@@ -36,6 +38,50 @@ function printSearchResults(results) {
   results.forEach(printSearchResult);
 }
 
+function createSearchCommission(query, item, recommendation) {
+  return {
+    id: createId("mon"),
+    type: "search_commission",
+    affiliate_user_id: recommendation.user_id,
+    product_id: item.product.id,
+    tenant_id: item.product.tenant_id,
+    recommendation_id: recommendation.id,
+    search_query: query,
+    amount: Number((recommendation.click_commission ?? 0).toFixed(2)),
+    currency: "USD",
+    status: "pending",
+    created_at: new Date().toISOString()
+  };
+}
+
+function createSearchCommissions(query, results) {
+  return results.flatMap((item) =>
+    item.recommendations.map((recommendation) =>
+      createSearchCommission(query, item, recommendation)
+    )
+  );
+}
+
+function saveSearchCommissions(query, results) {
+  const commissions = createSearchCommissions(query, results);
+
+  if (commissions.length === 0) {
+    return commissions;
+  }
+
+  const { monetizations } = getData();
+  writeJson(FILES.monetizations, monetizations.concat(commissions));
+  return commissions;
+}
+
+function printSearchCommissionSummary(commissions) {
+  if (commissions.length === 0) {
+    return;
+  }
+
+  console.log(`Search commissions recorded: ${commissions.length}`);
+}
+
 function commandSearch(query) {
   if (!query) {
     console.error("Error: search query is required.");
@@ -48,6 +94,7 @@ function commandSearch(query) {
   console.log(`\nSearch: ${query}`);
   console.log(`Total results: ${results.length}\n`);
   printSearchResults(results);
+  printSearchCommissionSummary(saveSearchCommissions(query, results));
 }
 
 module.exports = {

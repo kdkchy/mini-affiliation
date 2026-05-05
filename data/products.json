@@ -30,5 +30,13 @@
       "category": "sports apparel",
       "description": "Breathable workout shirt for gym, running, and fitness training.",
       "price": 35
+    },
+    {
+      "id": "product_5",
+      "tenant_id": "tenant_2",
+      "name": "Under Armour Gaming Laptop",
+      "category": "gaming gear",
+      "description": "Ultra fast laptop for gaming person",
+      "price": 35
     }
   ]

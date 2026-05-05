@@ -9,8 +9,16 @@ function printMonetization(mon, users, products) {
   console.log(`${mon.id}`);
   console.log(`Type: ${mon.type}`);
   console.log(`Affiliate: ${getDisplayName(affiliate, mon.affiliate_user_id)}`);
-  console.log(`Buyer: ${getDisplayName(buyer, mon.buyer_id)}`);
+  if (mon.buyer_id) {
+    console.log(`Buyer: ${getDisplayName(buyer, mon.buyer_id)}`);
+  }
   console.log(`Product: ${getDisplayName(product, mon.product_id)}`);
+  if (mon.search_query) {
+    console.log(`Search Query: ${mon.search_query}`);
+  }
+  if (mon.order_id) {
+    console.log(`Order: ${mon.order_id}`);
+  }
   console.log(`Amount: $${mon.amount}`);
   console.log(`Status: ${mon.status}`);
   console.log(`Created At: ${mon.created_at}`);
